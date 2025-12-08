@@ -1,4 +1,88 @@
-.APP{
-    background-color: aqua;
+.heading{
+  background-color: rgb(150, 109, 188);
+  color: black;
+  border-radius: 0%;
+  padding: 10px;
 }
+.paragraph{
+  background-color: bisque;
+  color: black;
+  padding: 10px;
+}
+.form{
+  background-color: aqua;
+  border: 2px;
+  padding: 10px;
+  
+}
+ .youtube{
+background-color: black;
+padding: 30px;
+ }
+ .li{
+  background-color: blueviolet;
+  color: black;
+ }
 
+  .table{
+    background-color: rgb(203, 139, 139);
+    padding: 10px;
+  }
+.h{
+  background-color: aquamarine;
+  padding: 10px;
+}
+.body :nth-child(2n+1){
+  background-color: rgb(219, 174, 217);
+  cursor: pointer;
+}
+.body :nth-child(2n+2){
+  background-color: blanchedalmond;
+  cursor: pointer;
+}
+.items :nth-child(2n+1){
+  background-color: bisque;
+cursor: pointer;
+}
+  .items :nth-child(2n+2){
+    background-color:beige ;
+    cursor: pointer;
+  }
+  .form :hover{
+    background-color: blanchedalmond;
+  }
+  .details{
+    background-color: aquamarine;
+  }
+.you{
+    background-color: black;
+    padding:30px;
+ 
+}
+.op{
+    background-color: brown;
+    padding: 15px;
+}
+.p{
+    background-color: yellow;
+}
+.s{
+    background-color: red;
+    padding: 5px;
+}
+.p{
+    background-color: orangered;
+    padding: 3px;
+}
+.js{
+    background-color: orchid;
+    padding: 3px;
+}
+.no{
+    background-color: blueviolet;
+    padding: 3px;
+}
+.cs{
+    background-color: azure;
+    padding: 3px;
+}
