@@ -66,23 +66,3 @@ cursor: pointer;
 .p{
     background-color: yellow;
 }
-.s{
-    background-color: red;
-    padding: 5px;
-}
-.p{
-    background-color: orangered;
-    padding: 3px;
-}
-.js{
-    background-color: orchid;
-    padding: 3px;
-}
-.no{
-    background-color: blueviolet;
-    padding: 3px;
-}
-.cs{
-    background-color: azure;
-    padding: 3px;
-}
